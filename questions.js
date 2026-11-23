@@ -1546,5 +1546,1325 @@ window.QUESTIONS = [
     "why": "Least privilege grants only the permissions required for a task, scoped to the needed resources where possible.",
     "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html",
     "sourceLabel": "AWS IAM access policies"
+  },
+  {
+    "id": "c3-01",
+    "chapter": 3,
+    "topic": "PaaS responsibilities",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "In PaaS, who manages the underlying servers and operating system?",
+    "options": [
+      "The app developer",
+      "The app's end users",
+      "The DNS registrar",
+      "The platform provider"
+    ],
+    "answer": 3,
+    "why": "The platform provider.",
+    "page": 5,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-02",
+    "chapter": 3,
+    "topic": "App Engine",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "Which platform hosts web apps on Google-managed infrastructure?",
+    "options": [
+      "Heroku",
+      "Azure App Service",
+      "Google App Engine",
+      "Elastic Beanstalk"
+    ],
+    "answer": 2,
+    "why": "Google App Engine.",
+    "page": 7,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-03",
+    "chapter": 3,
+    "topic": "App Engine storage",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What is a stored object called in App Engine Datastore?",
+    "options": [
+      "A servlet",
+      "An entity",
+      "A dyno",
+      "A container"
+    ],
+    "answer": 1,
+    "why": "An entity.",
+    "page": 12,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-04",
+    "chapter": 3,
+    "topic": "Heroku",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What is Heroku's isolated application runtime called in the lecture?",
+    "options": [
+      "A dyno",
+      "A datastore entity",
+      "An EC2 load balancer",
+      "A servlet"
+    ],
+    "answer": 0,
+    "why": "A dyno.",
+    "page": 16,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-05",
+    "chapter": 3,
+    "topic": "Elastic Beanstalk",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What does Elastic Beanstalk provision after a developer uploads app code?",
+    "options": [
+      "Resources such as EC2 instances and load balancers",
+      "Only the application's source files",
+      "A developer workstation",
+      "A local Git repository"
+    ],
+    "answer": 0,
+    "why": "Resources such as EC2 instances and load balancers.",
+    "page": 17,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-06",
+    "chapter": 3,
+    "topic": "Scaling",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What does vertical scaling increase?",
+    "options": [
+      "The number of server instances",
+      "The number of routing rules",
+      "The number of application releases",
+      "Resources on a single server"
+    ],
+    "answer": 3,
+    "why": "Resources on a single server.",
+    "page": 21,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-07",
+    "chapter": 3,
+    "topic": "Load balancing",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What does a load balancer distribute?",
+    "options": [
+      "Source code across branches",
+      "CPU cores within a server",
+      "Incoming traffic across servers",
+      "Images across Dockerfiles"
+    ],
+    "answer": 2,
+    "why": "Incoming traffic across servers.",
+    "page": 25,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-08",
+    "chapter": 3,
+    "topic": "Containers",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What does containerization package together?",
+    "options": [
+      "Every application on the host",
+      "Application code and its runtime dependencies",
+      "Only the app's source control history",
+      "A separate guest OS kernel for each app"
+    ],
+    "answer": 1,
+    "why": "Application code and its runtime dependencies.",
+    "page": 35,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-09",
+    "chapter": 3,
+    "topic": "Docker",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What does Docker help developers build, package, and run?",
+    "options": [
+      "Only relational schemas",
+      "Applications in containers",
+      "Entire physical servers",
+      "Incoming request queues"
+    ],
+    "answer": 1,
+    "why": "Applications in containers.",
+    "page": 38,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-10",
+    "chapter": 3,
+    "topic": "Docker images",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What is a Docker image?",
+    "options": [
+      "A read-only template for creating containers",
+      "A running container's writable layer",
+      "A running Docker daemon",
+      "A host port mapping"
+    ],
+    "answer": 0,
+    "why": "A read-only template for creating containers.",
+    "page": 43,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-11",
+    "chapter": 3,
+    "topic": "App Engine storage",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A team needs relational SQL for one service and schema-less entities for another. Which pairing matches the lecture?",
+    "options": [
+      "Datastore for relational data and Cloud SQL for entities",
+      "Cloud SQL for both storage models",
+      "Datastore for both storage models",
+      "Cloud SQL for relational data and Datastore for entities"
+    ],
+    "answer": 3,
+    "why": "Cloud SQL for relational data and Datastore for entities.",
+    "page": 12,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-12",
+    "chapter": 3,
+    "topic": "Azure App Service",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A web team wants Azure to maintain servers and runtime components. What should the team focus on?",
+    "options": [
+      "Patching the host operating system",
+      "Maintaining the physical network",
+      "Writing and maintaining the application code",
+      "Replacing failed host hardware"
+    ],
+    "answer": 2,
+    "why": "Writing and maintaining the application code.",
+    "page": 14,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-13",
+    "chapter": 3,
+    "topic": "Azure App Service",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "Can a team use the Azure offering discussed to host a Python REST API on Linux?",
+    "options": [
+      "No, it hosts mobile backends only",
+      "No, Python requires Windows in this offering",
+      "Yes, it supports REST APIs, Python, and Linux",
+      "No, REST APIs need a separate IaaS product"
+    ],
+    "answer": 2,
+    "why": "Yes, it supports REST APIs, Python, and Linux.",
+    "page": 15,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-14",
+    "chapter": 3,
+    "topic": "Scaling",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A team changes from two app instances to five with the same CPU and RAM per instance. What changed?",
+    "options": [
+      "It scaled vertically",
+      "It scaled horizontally",
+      "It changed its load balancing algorithm",
+      "It moved to a larger single host"
+    ],
+    "answer": 1,
+    "why": "It scaled horizontally.",
+    "page": 21,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-15",
+    "chapter": 3,
+    "topic": "Scaling",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "Traffic falls after an event. What can an autoscaler do to cut unnecessary compute cost?",
+    "options": [
+      "Remove excess instances",
+      "Assign more traffic to each new instance while keeping all instances",
+      "Increase RAM on every instance",
+      "Disable the application routes"
+    ],
+    "answer": 0,
+    "why": "Remove excess instances.",
+    "page": 22,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-16",
+    "chapter": 3,
+    "topic": "Scaling",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "Workers cannot keep up with incoming jobs. Which metric from the lecture directly captures the backlog?",
+    "options": [
+      "Container image size",
+      "Number of DNS records",
+      "Number of Dockerfile instructions",
+      "Queue length"
+    ],
+    "answer": 3,
+    "why": "Queue length.",
+    "page": 23,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-17",
+    "chapter": 3,
+    "topic": "Load balancing",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A load balancer sends requests to A, then B, then C, then A again. Which method is it using?",
+    "options": [
+      "Least connections",
+      "IP hash",
+      "Vertical scaling",
+      "Round robin"
+    ],
+    "answer": 3,
+    "why": "Round robin.",
+    "page": 27,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-18",
+    "chapter": 3,
+    "topic": "Load balancing",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "One app instance fails while two remain healthy. What can the balancer do to maintain availability?",
+    "options": [
+      "Send more requests to the failed instance",
+      "Increase resources on the failed instance automatically",
+      "Route requests to the healthy instances",
+      "Replace the app image on the healthy instances"
+    ],
+    "answer": 2,
+    "why": "Route requests to the healthy instances.",
+    "page": 28,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-19",
+    "chapter": 3,
+    "topic": "Docker layers",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "Two containers start from the same image. Where do writes specific to each container go?",
+    "options": [
+      "The shared read-only image",
+      "Each container's own writable layer",
+      "The Dockerfile on the host",
+      "A single writable layer shared by both containers"
+    ],
+    "answer": 1,
+    "why": "Each container's own writable layer.",
+    "page": 44,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-20",
+    "chapter": 3,
+    "topic": "Dockerfile",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "At what stage does RUN pip install -r requirements.txt execute in a Dockerfile?",
+    "options": [
+      "During image build",
+      "Each time a user sends a request",
+      "Only after a container port is published",
+      "When Docker stops the container"
+    ],
+    "answer": 0,
+    "why": "During image build.",
+    "page": 52,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-21",
+    "chapter": 3,
+    "topic": "PaaS responsibilities",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A team needs to use a runtime the provider does not support. What should it check before choosing the PaaS option described?",
+    "options": [
+      "Whether the platform accepts that runtime or a supported deployment format",
+      "Whether the app has a relational database only",
+      "Whether the load balancer uses round robin",
+      "Whether every developer can patch the provider's host"
+    ],
+    "answer": 0,
+    "why": "Whether the platform accepts that runtime or a supported deployment format.",
+    "page": 5,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-22",
+    "chapter": 3,
+    "topic": "Load balancing",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A fixed pool has spare capacity, but all requests reach one instance. Which change addresses the immediate problem?",
+    "options": [
+      "Add more instances without changing routing",
+      "Increase the idle instances' memory",
+      "Set a lower autoscaling maximum",
+      "Distribute requests across the existing pool"
+    ],
+    "answer": 3,
+    "why": "Distribute requests across the existing pool.",
+    "page": 19,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-23",
+    "chapter": 3,
+    "topic": "Scaling",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "Demand doubles each afternoon and falls at night. Which strategy supports performance and avoids paying for idle capacity overnight?",
+    "options": [
+      "Permanently size all instances for peak demand",
+      "Remove instances at peak and add them overnight",
+      "Scale out during peak demand and scale back at night",
+      "Use a fixed pool and change the request order only"
+    ],
+    "answer": 2,
+    "why": "Scale out during peak demand and scale back at night.",
+    "page": 24,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-24",
+    "chapter": 3,
+    "topic": "Load balancing",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "Servers A, B, and C have 18, 4, and 11 active connections. Which algorithm and target fit a policy favoring the least connected server?",
+    "options": [
+      "Round robin, A",
+      "Least connections, B",
+      "IP hash, C",
+      "Least connections, A"
+    ],
+    "answer": 1,
+    "why": "Least connections, B.",
+    "page": 27,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-25",
+    "chapter": 3,
+    "topic": "Load balancing",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "Which method bases the assignment on a client attribute, and what is that attribute?",
+    "options": [
+      "Round robin, the client's active connection count",
+      "IP hash, the client's IP address",
+      "Least connections, the client's IP address",
+      "IP hash, the server's available RAM"
+    ],
+    "answer": 1,
+    "why": "IP hash, the client's IP address.",
+    "page": 27,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-26",
+    "chapter": 3,
+    "topic": "Scaling and balancing",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "After a burst ends, two of six app instances are removed. How should the two mechanisms cooperate?",
+    "options": [
+      "Scaling reduces capacity and the balancer routes to the four remaining instances",
+      "The balancer creates the removed instances and scaling routes requests",
+      "Scaling changes request order and the balancer retains all six destinations",
+      "The balancer sends requests only to the removed instances"
+    ],
+    "answer": 0,
+    "why": "Scaling reduces capacity and the balancer routes to the four remaining instances.",
+    "page": 29,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-27",
+    "chapter": 3,
+    "topic": "Containers",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A deployment specifically needs distinct guest kernels for two workloads. Why do ordinary containers in the lecture fail that requirement?",
+    "options": [
+      "They share one writable layer across all containers",
+      "They cannot package application libraries",
+      "They cannot be run independently",
+      "They share the host's operating system kernel"
+    ],
+    "answer": 3,
+    "why": "They share the host's operating system kernel.",
+    "page": 36,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-28",
+    "chapter": 3,
+    "topic": "Docker benefits",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "An order-processing service needs extra capacity, while a notification service is idle. What deployment design fits the Docker benefits slide?",
+    "options": [
+      "Run both as a single container and scale them together",
+      "Give both services the same fixed number of replicas",
+      "Package them separately and scale only the order service",
+      "Move both services to a larger shared image without changing instances"
+    ],
+    "answer": 2,
+    "why": "Package them separately and scale only the order service.",
+    "page": 40,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-29",
+    "chapter": 3,
+    "topic": "Docker daemon",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A Docker API request starts a container and sets up its network. Which component processes the request and manages those resources?",
+    "options": [
+      "Dockerfile",
+      "Application image",
+      "Docker daemon",
+      "Client browser"
+    ],
+    "answer": 2,
+    "why": "Docker daemon.",
+    "page": 47,
+    "sourceType": "course"
+  },
+  {
+    "id": "c3-30",
+    "chapter": 3,
+    "topic": "Dockerfile",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "An image build launches the web server and never finishes. Which change correctly separates setup from startup?",
+    "options": [
+      "Use EXPOSE to launch the server and CMD for dependency installation",
+      "Use RUN for build setup and CMD or ENTRYPOINT for server startup",
+      "Start the server with RUN and move setup to EXPOSE",
+      "Use COPY to start the server at build time"
+    ],
+    "answer": 1,
+    "why": "Use RUN for build setup and CMD or ENTRYPOINT for server startup.",
+    "page": 52,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-01",
+    "chapter": 4,
+    "topic": "SaaS delivery",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "Where are a typical SaaS application's software and associated data hosted?",
+    "options": [
+      "Centrally by the service",
+      "Only on every user's workstation",
+      "In each browser's executable cache",
+      "On the customer's local install media"
+    ],
+    "answer": 0,
+    "why": "Centrally by the service.",
+    "page": 6,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-02",
+    "chapter": 4,
+    "topic": "SaaS delivery",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What SaaS product does the startup example use to manage new customers?",
+    "options": [
+      "A virtual machine image",
+      "A network load balancer",
+      "An operating system kernel",
+      "A web-based CRM"
+    ],
+    "answer": 3,
+    "why": "A web-based CRM.",
+    "page": 7,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-03",
+    "chapter": 4,
+    "topic": "SaaS benefits",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What SaaS feature helps teams share and collaborate on the same data?",
+    "options": [
+      "Separate binary installations per user",
+      "Independent local data copies only",
+      "Central storage",
+      "Dedicated hardware per user"
+    ],
+    "answer": 2,
+    "why": "Central storage.",
+    "page": 11,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-04",
+    "chapter": 4,
+    "topic": "SOA",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What does SOA stand for?",
+    "options": [
+      "Software Operations Access",
+      "Service Oriented Architecture",
+      "Shared Organization Accounts",
+      "Service Ownership Agreement"
+    ],
+    "answer": 1,
+    "why": "Service Oriented Architecture.",
+    "page": 17,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-05",
+    "chapter": 4,
+    "topic": "SOA",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "Which service sends email or messages in the lecture's shopping app example?",
+    "options": [
+      "Product service",
+      "Notification service",
+      "Order service",
+      "User service"
+    ],
+    "answer": 1,
+    "why": "Notification service.",
+    "page": 19,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-06",
+    "chapter": 4,
+    "topic": "Multi-tenancy",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What does one application instance do in the shared multi-tenant model?",
+    "options": [
+      "Serves multiple customer organizations",
+      "Serves exactly one customer organization",
+      "Makes every customer an administrator",
+      "Merges all customer access rights"
+    ],
+    "answer": 0,
+    "why": "Serves multiple customer organizations.",
+    "page": 31,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-07",
+    "chapter": 4,
+    "topic": "Multi-tenancy",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What maintenance advantage can shared infrastructure provide?",
+    "options": [
+      "Patch every customer's separate stack individually",
+      "Avoid all future updates",
+      "Make customers maintain the provider's hardware",
+      "Apply a platform patch once for the shared environment"
+    ],
+    "answer": 3,
+    "why": "Apply a platform patch once for the shared environment.",
+    "page": 35,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-08",
+    "chapter": 4,
+    "topic": "Authentication",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What does authentication verify?",
+    "options": [
+      "Which data the user may export",
+      "Which API operations the role permits",
+      "The identity of the user",
+      "How much storage the user consumes"
+    ],
+    "answer": 2,
+    "why": "The identity of the user.",
+    "page": 41,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-09",
+    "chapter": 4,
+    "topic": "Authentication",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What does SSO let a user do?",
+    "options": [
+      "Request a new password for every action",
+      "Share one admin account across tenants",
+      "Sign in once to access multiple systems",
+      "Bypass identity verification for everyone"
+    ],
+    "answer": 2,
+    "why": "Sign in once to access multiple systems.",
+    "page": 42,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-10",
+    "chapter": 4,
+    "topic": "APIs",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What is an API in the context of SaaS integration?",
+    "options": [
+      "A dedicated physical server for each user",
+      "Rules that let software systems communicate",
+      "A backup copy of a SaaS application",
+      "A directory of user passwords"
+    ],
+    "answer": 1,
+    "why": "Rules that let software systems communicate.",
+    "page": 56,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-11",
+    "chapter": 4,
+    "topic": "SaaS drawbacks",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A team sees cloud document edits synchronize poorly on a slow connection. Which drawback explains this?",
+    "options": [
+      "Dependence on adequate internet connectivity",
+      "Lack of centralized storage by design",
+      "Too much local disk space",
+      "Excessive local binary updates"
+    ],
+    "answer": 0,
+    "why": "Dependence on adequate internet connectivity.",
+    "page": 12,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-12",
+    "chapter": 4,
+    "topic": "SaaS drawbacks",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "Several clients lose access when their SaaS provider goes offline. Which risk does this illustrate?",
+    "options": [
+      "Excessive local customization",
+      "Misuse of API version numbers",
+      "Poor choice of browser font",
+      "Dependence on provider availability"
+    ],
+    "answer": 3,
+    "why": "Dependence on provider availability.",
+    "page": 15,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-13",
+    "chapter": 4,
+    "topic": "SOA",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "System A sends records in a format System B cannot read. What can the SOA layer do?",
+    "options": [
+      "Require the systems to use the same runtime before sending anything",
+      "Replicate every user's credentials",
+      "Drop all records with a different field name",
+      "Transform the records into System B's format"
+    ],
+    "answer": 3,
+    "why": "Transform the records into System B's format.",
+    "page": 26,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-14",
+    "chapter": 4,
+    "topic": "SOA",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A Java service needs to exchange data with one built on another platform. Which SOA property allows it?",
+    "options": [
+      "Vertical scaling",
+      "Tenant isolation",
+      "Interoperability",
+      "Centralized billing"
+    ],
+    "answer": 2,
+    "why": "Interoperability.",
+    "page": 28,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-15",
+    "chapter": 4,
+    "topic": "Multi-tenancy",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A product shares one application but provisions a dedicated database for each customer. Which model is this?",
+    "options": [
+      "Shared application and shared database",
+      "Shared application with separate databases",
+      "Separate application and separate database",
+      "Separate applications with one database"
+    ],
+    "answer": 1,
+    "why": "Shared application with separate databases.",
+    "page": 33,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-16",
+    "chapter": 4,
+    "topic": "Multi-tenancy",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "One customer runs a resource-heavy job and others see slower responses. What is the effect called?",
+    "options": [
+      "Noisy neighbor",
+      "API versioning",
+      "Single sign-on",
+      "Application reuse"
+    ],
+    "answer": 0,
+    "why": "Noisy neighbor.",
+    "page": 36,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-17",
+    "chapter": 4,
+    "topic": "SaaS integration",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A new Salesforce lead should trigger an email campaign via Mailchimp. What does connecting the two tools achieve?",
+    "options": [
+      "Automated data sharing between SaaS applications",
+      "Local installation of both platforms",
+      "Physical migration of the CRM server",
+      "Replacement of authentication with a shared password"
+    ],
+    "answer": 0,
+    "why": "Automated data sharing between SaaS applications.",
+    "page": 40,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-18",
+    "chapter": 4,
+    "topic": "Authentication",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A user supplies a password and then an authenticator code. Which method is being used?",
+    "options": [
+      "Single sign-on alone",
+      "API versioning",
+      "Role-based authorization alone",
+      "Multi-factor authentication"
+    ],
+    "answer": 3,
+    "why": "Multi-factor authentication.",
+    "page": 42,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-19",
+    "chapter": 4,
+    "topic": "APIs",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A client needs to ask for exactly the fields it wants. Which API type in the lecture is designed for that?",
+    "options": [
+      "Webhook",
+      "SOAP",
+      "GraphQL",
+      "SAML"
+    ],
+    "answer": 2,
+    "why": "GraphQL.",
+    "page": 56,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-20",
+    "chapter": 4,
+    "topic": "Business systems",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "Where should a company primarily track inventory, purchasing, and production?",
+    "options": [
+      "CRM",
+      "ERP",
+      "Identity provider",
+      "Load balancer"
+    ],
+    "answer": 1,
+    "why": "ERP.",
+    "page": 60,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-21",
+    "chapter": 4,
+    "topic": "SOA",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "System B is temporarily unavailable after System A submits a valid request. Which SOA middleware behavior matches the lecture?",
+    "options": [
+      "Discard the request once and require A to query B directly",
+      "Store the request and retry when B returns",
+      "Send the same request to an unrelated service",
+      "Return a successful result without processing"
+    ],
+    "answer": 1,
+    "why": "Store the request and retry when B returns.",
+    "page": 26,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-22",
+    "chapter": 4,
+    "topic": "SOA",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A backend service changes its internal language but keeps its public interface stable. Which principle minimizes changes required in consumers?",
+    "options": [
+      "Loose coupling through a standard interface",
+      "Shared source code across all services",
+      "Shared database internals across consumers",
+      "Vertical scaling of every consumer"
+    ],
+    "answer": 0,
+    "why": "Loose coupling through a standard interface.",
+    "page": 28,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-23",
+    "chapter": 4,
+    "topic": "Multi-tenancy",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A low-cost platform shares its application and database. What distinguishes individual tenants' data in the lecture's model?",
+    "options": [
+      "A dedicated database for each tenant",
+      "A dedicated app deployment for each tenant",
+      "The API version number",
+      "A tenant ID associated with the data"
+    ],
+    "answer": 3,
+    "why": "A tenant ID associated with the data.",
+    "page": 32,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-24",
+    "chapter": 4,
+    "topic": "Multi-tenancy",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A regulated customer requires both a dedicated app instance and a dedicated database. Which option fits, and what is the trade-off?",
+    "options": [
+      "Shared app and database, with the highest isolation and lowest cost",
+      "Shared application with separate databases, with exclusive app compute",
+      "Separate application and database, with higher isolation and cost",
+      "Separate app with shared database, with a dedicated database per tenant"
+    ],
+    "answer": 2,
+    "why": "Separate application and database, with higher isolation and cost.",
+    "page": 34,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-25",
+    "chapter": 4,
+    "topic": "Multi-tenancy",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "An update applied to all tenants simultaneously breaks one tenant's workflow. What shared architecture challenge does this show?",
+    "options": [
+      "Interoperability between programming languages",
+      "Insufficient SaaS authentication factors",
+      "Upgrade and version control across tenants",
+      "CRM and ERP ownership overlap"
+    ],
+    "answer": 2,
+    "why": "Upgrade and version control across tenants.",
+    "page": 37,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-26",
+    "chapter": 4,
+    "topic": "Multi-tenancy",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A user in tenant A can read another tenant's data after a configuration error. Which control failed to achieve its intended outcome?",
+    "options": [
+      "API naming conventions",
+      "Tenant isolation",
+      "Horizontal scaling",
+      "Application packaging"
+    ],
+    "answer": 1,
+    "why": "Tenant isolation.",
+    "page": 38,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-27",
+    "chapter": 4,
+    "topic": "Authentication and authorization",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A signed-in user can view a report but is denied the export action. Which check governs the denial?",
+    "options": [
+      "Authorization for the export action",
+      "Authentication of the user's identity again",
+      "API version negotiation",
+      "Application availability"
+    ],
+    "answer": 0,
+    "why": "Authorization for the export action.",
+    "page": 45,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-28",
+    "chapter": 4,
+    "topic": "SaaS integration",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A user grants limited access to a cloud account. What should the integration use to call the provider's API in the example?",
+    "options": [
+      "The user's provider password",
+      "A database backup from the provider",
+      "A load balancer session identifier",
+      "The issued scoped access token"
+    ],
+    "answer": 3,
+    "why": "The issued scoped access token.",
+    "page": 47,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-29",
+    "chapter": 4,
+    "topic": "SaaS integration",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A signup event reaches middleware, but the destination uses a different schema. What should happen before delivery?",
+    "options": [
+      "Disable destination authorization",
+      "Send the raw payload repeatedly",
+      "Replace the target API with local file storage",
+      "Transform the payload into the destination format"
+    ],
+    "answer": 3,
+    "why": "Transform the payload into the destination format.",
+    "page": 58,
+    "sourceType": "course"
+  },
+  {
+    "id": "c4-30",
+    "chapter": 4,
+    "topic": "API design",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "An API needs a breaking schema change while existing integrations remain in service. Which action fits the lecture's design guidance?",
+    "options": [
+      "Replace the response contract at the old endpoint immediately",
+      "Raise the rate limit and keep the same breaking contract",
+      "Publish the changed contract as a new API version and keep the old one available",
+      "Change only the URL's resource name for all clients"
+    ],
+    "answer": 2,
+    "why": "Publish the changed contract as a new API version and keep the old one available.",
+    "page": 64,
+    "sourceType": "course"
+  },
+  {
+    "id": "b3-1",
+    "chapter": 3,
+    "topic": "Docker port publishing",
+    "prompt": "What does the -p option do when creating a container?",
+    "options": [
+      "Builds a new image",
+      "Publishes a container port on the host",
+      "Starts a registry",
+      "Changes the image tag"
+    ],
+    "answer": 1,
+    "why": "Port publishing creates a mapping between a host port and a container port.",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "audience": "junior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/",
+    "sourceLabel": "Docker Docs: Publishing and exposing ports"
+  },
+  {
+    "id": "b3-2",
+    "chapter": 3,
+    "topic": "Docker port publishing",
+    "prompt": "Which side of 8080:80 is the host port?",
+    "options": [
+      "80",
+      "Both numbers",
+      "8080",
+      "Neither number"
+    ],
+    "answer": 2,
+    "why": "The short mapping syntax lists the host port first, followed by the container port.",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "audience": "junior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/",
+    "sourceLabel": "Docker Docs: Publishing and exposing ports"
+  },
+  {
+    "id": "b3-3",
+    "chapter": 3,
+    "topic": "Docker port publishing",
+    "prompt": "A developer needs a published service reachable only from the Docker host. Which address should the port binding specify?",
+    "options": [
+      "0.0.0.0",
+      "The public IP of the host",
+      "The registry hostname",
+      "127.0.0.1"
+    ],
+    "answer": 3,
+    "why": "Binding to the IPv4 loopback address limits access to the Docker host.",
+    "difficulty": "hard",
+    "style": "applied",
+    "audience": "senior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/",
+    "sourceLabel": "Docker Docs: Publishing and exposing ports"
+  },
+  {
+    "id": "b3-4",
+    "chapter": 3,
+    "topic": "Docker port publishing",
+    "prompt": "One container already publishes host port 8080 to its port 80. How can a second container running the same image publish its service on that host?",
+    "options": [
+      "Use a different host port and still target container port 80",
+      "Reuse the exact host address and port for both containers",
+      "Change the image tag and reuse port 8080",
+      "Expose port 80 in the Dockerfile only"
+    ],
+    "answer": 0,
+    "why": "The host ports must differ for separate bindings on the same address. Both containers may listen internally on port 80.",
+    "difficulty": "hard",
+    "style": "applied",
+    "audience": "senior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/",
+    "sourceLabel": "Docker Docs: Publishing and exposing ports"
+  },
+  {
+    "id": "b3-5",
+    "chapter": 3,
+    "topic": "Docker port publishing",
+    "prompt": "A teammate assumes EXPOSE in a Dockerfile makes the app accessible on a host port. What is missing?",
+    "options": [
+      "A second EXPOSE instruction for the same port",
+      "A port publishing configuration when running the container",
+      "A change to the image name",
+      "A restart of the image build"
+    ],
+    "answer": 1,
+    "why": "EXPOSE documents intended ports. Publishing is what creates the host port mapping.",
+    "difficulty": "medium",
+    "style": "scenario",
+    "audience": "interview",
+    "sourceType": "bonus",
+    "sourceUrl": "https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/",
+    "sourceLabel": "Docker Docs: Publishing and exposing ports"
+  },
+  {
+    "id": "b3-6",
+    "chapter": 3,
+    "topic": "Docker port publishing",
+    "prompt": "An app listens on port 3000 inside its container. The team wants to open it at localhost:9000 on the host. Which mapping fits?",
+    "options": [
+      "127.0.0.1:3000:9000",
+      "127.0.0.1:9000:9000",
+      "127.0.0.1:9000:3000",
+      "127.0.0.1:3000:3000"
+    ],
+    "answer": 2,
+    "why": "Bind host port 9000 on loopback and forward it to the application's container port 3000.",
+    "difficulty": "medium",
+    "style": "scenario",
+    "audience": "interview",
+    "sourceType": "bonus",
+    "sourceUrl": "https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/",
+    "sourceLabel": "Docker Docs: Publishing and exposing ports"
+  },
+  {
+    "id": "b4-1",
+    "chapter": 4,
+    "topic": "Tenant isolation",
+    "prompt": "In a shared deployment, what can application code use to distinguish customer records?",
+    "options": [
+      "A deployment timestamp",
+      "A public port number",
+      "The version of the browser",
+      "A tenant identifier"
+    ],
+    "answer": 3,
+    "why": "A tenant identifier can associate shared database records with the owning tenant.",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "audience": "junior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://learn.microsoft.com/azure/architecture/guide/multitenant/considerations/tenancy-models",
+    "sourceLabel": "Microsoft Learn: Multitenant architecture"
+  },
+  {
+    "id": "b4-2",
+    "chapter": 4,
+    "topic": "Deployment stamps",
+    "prompt": "What does an independent deployment stamp serve?",
+    "options": [
+      "A subset of tenants or users",
+      "Every user across all installations by definition",
+      "Only the release build system",
+      "Only the identity provider"
+    ],
+    "answer": 0,
+    "why": "Each stamp is an independent installation serving an assigned subset of customers.",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "audience": "junior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://learn.microsoft.com/en-us/azure/architecture/patterns/deployment-stamp",
+    "sourceLabel": "Microsoft Learn: Multitenant architecture"
+  },
+  {
+    "id": "b4-3",
+    "chapter": 4,
+    "topic": "Tenant isolation",
+    "prompt": "A customer's workload regularly degrades neighbors' performance. Which option removes resource contention from that tenant on the shared stack?",
+    "options": [
+      "Give that customer a different URL on the same stack",
+      "Move that customer to a dedicated deployment",
+      "Rename the shared database",
+      "Use a different release tag on the same compute instance"
+    ],
+    "answer": 1,
+    "why": "Dedicated infrastructure removes the tenant's workload from the shared resource pool.",
+    "difficulty": "hard",
+    "style": "applied",
+    "audience": "senior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://learn.microsoft.com/azure/architecture/guide/multitenant/considerations/tenancy-models",
+    "sourceLabel": "Microsoft Learn: Multitenant architecture"
+  },
+  {
+    "id": "b4-4",
+    "chapter": 4,
+    "topic": "Deployment rings",
+    "prompt": "How can a team limit how many tenants receive a risky infrastructure update at once?",
+    "options": [
+      "Update all stamps at the same time",
+      "Make every stamp use a shared database",
+      "Roll out the update in deployment rings",
+      "Remove release version tracking"
+    ],
+    "answer": 2,
+    "why": "Deployment rings group infrastructure and let teams roll updates out progressively.",
+    "difficulty": "hard",
+    "style": "applied",
+    "audience": "senior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/deployment-configuration",
+    "sourceLabel": "Microsoft Learn: Multitenant architecture"
+  },
+  {
+    "id": "b4-5",
+    "chapter": 4,
+    "topic": "Tenant routing",
+    "prompt": "What does the tenant mapping layer resolve when a request arrives?",
+    "options": [
+      "Which programming language the user prefers",
+      "What order database columns use",
+      "Which region the user's browser was installed in",
+      "Which deployment holds the tenant's data"
+    ],
+    "answer": 3,
+    "why": "The mapper identifies the deployment that should handle requests for that tenant.",
+    "difficulty": "medium",
+    "style": "scenario",
+    "audience": "interview",
+    "sourceType": "bonus",
+    "sourceUrl": "https://learn.microsoft.com/azure/architecture/guide/multitenant/considerations/tenancy-models",
+    "sourceLabel": "Microsoft Learn: Multitenant architecture"
+  },
+  {
+    "id": "b4-6",
+    "chapter": 4,
+    "topic": "Deployment stamps",
+    "prompt": "An interviewer asks how to contain an outage to fewer customers. What feature of deployment stamps helps?",
+    "options": [
+      "Independent stamps isolate failures to the customers assigned to the affected deployment",
+      "One central database guarantees every stamp stays available",
+      "Routing all customers through a single app instance isolates failures",
+      "Sharing the same runtime process keeps failures local"
+    ],
+    "answer": 0,
+    "why": "Independent deployments can limit the impact of an outage to the affected stamp.",
+    "difficulty": "medium",
+    "style": "scenario",
+    "audience": "interview",
+    "sourceType": "bonus",
+    "sourceUrl": "https://learn.microsoft.com/en-us/azure/architecture/patterns/deployment-stamp",
+    "sourceLabel": "Microsoft Learn: Multitenant architecture"
   }
 ];

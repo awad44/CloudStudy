@@ -10,7 +10,7 @@ Open `index.html` in a browser or serve this folder with a static file server. G
 
 Official PDFs are in `lectures/`; visitors can preview, open, and download them. Only the owner replaces or removes PDFs in the local project, then reviews the question bank and publishes the change. No public upload interface exists.
 
-Each lecture has 36 questions: 30 grounded in that lecture PDF (10 Easy, 10 Medium, 10 Hard) plus 6 bonus questions (2 Junior, 2 Senior, 2 Interview). Difficulty, question style (Fundamentals, Applied, Scenarios), and bonus audience are independent filters. Course questions cite a PDF page; bonus questions cite the relevant NIST or AWS source. The site supports practice and exam modes, flexible session lengths, progress/history, bookmarks, and retrying mistakes.
+The four lectures have 144 questions in total. Each lecture has 36 questions: 30 grounded in that lecture PDF (10 Easy, 10 Medium, 10 Hard) plus 6 bonus questions (2 Junior, 2 Senior, 2 Interview). Difficulty, question style (Fundamentals, Applied, Scenarios), and bonus audience are independent filters. Course questions cite a PDF page; bonus questions cite the relevant official reference. The site supports practice and exam modes, flexible session lengths, progress/history, bookmarks, and retrying mistakes.
 
 ## Repeatable update and GitHub Pages workflow
 

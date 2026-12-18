@@ -159,3 +159,67 @@ body.dark .icon-btn:hover::before,body.dark .icon-btn:hover::after{background:#c
   .quiz-question{font-size:21px}
   .option{font-size:13.5px}
 }
+
+/* Lecture selection and the planned question mix */
+.setup-card, .form-row label, .form-row select { min-width: 0; }
+.lecture-picker { min-width: 0; margin: 0; padding: 0; border: 0; }
+.lecture-picker legend { padding: 0; }
+#lectureFilter .filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  color: var(--ink);
+}
+#lectureFilter .filter-chip::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px #92a0b8;
+}
+#lectureFilter .selected::before {
+  background: #4b60cb;
+  color: white;
+  content: "✓";
+  box-shadow: none;
+  font: bold 11px/14px sans-serif;
+  text-align: center;
+}
+#lectureFilter .selected { border-color: #94a6ef; color: #374caa; }
+.setup-card .filter-chip:focus-visible { outline: 3px solid #8194f1; outline-offset: 2px; }
+.setup-card .muted, .start-row small { color: #61708a; }
+.setup-card .field-label { color: var(--ink); }
+.session-fields { grid-template-columns: 1fr .8fr 1.3fr; }
+.session-fields select { width: 100%; text-overflow: ellipsis; }
+.session-mix {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 20px 0 16px;
+  padding: 13px 0;
+  border-radius: 12px;
+  background: var(--bg);
+  font-variant-numeric: tabular-nums;
+}
+.session-mix div { text-align: center; }
+.session-mix div + div { border-left: 1px solid var(--line); }
+.session-mix dt { color: #53637c; font-size: 13px; }
+.session-mix dd { margin: 0; font: 800 21px/1.4 Manrope, sans-serif; }
+.session-mix div:last-child > * { color: #4359c4; font-weight: 800; }
+.setup-card .start-row strong { font-size: 15px; }
+.setup-card .start-row .button { font-size: 14px; }
+#startQuiz:disabled { opacity: .5; cursor: default; transform: none; }
+body.dark .session-mix dt, body.dark .setup-card .muted,
+body.dark .start-row small, body.dark .form-row label { color: #b1bfd5; }
+body.dark #lectureFilter .selected, body.dark .session-mix div:last-child > * { color: #c1cdff; }
+body.dark #lectureFilter .selected::before { background: #5068d4; }
+@media (max-width: 1000px) {
+  .session-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .session-fields label:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .session-fields, .practice-grid { grid-template-columns: minmax(0, 1fr); }
+  .session-mix dt { font-size: 12px; }
+  .session-mix dd { font-size: 18px; }
+  .setup-card .start-row { flex-direction: column; align-items: stretch; gap: 12px; }
+}

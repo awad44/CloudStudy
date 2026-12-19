@@ -4,13 +4,14 @@ const lectureFiles = {
   2: 'lectures/chapter-02-iaas.pdf',
   3: 'lectures/chapter-03-paas.pdf',
   4: 'lectures/chapter-04-saas.pdf',
+  5: 'lectures/chapter-05-cloud-native.pdf',
 };
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];const store={get(k,d){try{return JSON.parse(localStorage.getItem('cloudstudy.'+k))??d}catch{return d}},set(k,v){localStorage.setItem('cloudstudy.'+k,JSON.stringify(v))}};let selected={difficulty:['easy','medium','hard'],style:['fundamental','applied','scenario'],audience:['junior','senior','interview']},sessionSet='all',session=[],answers={},index=0,mode='practice',toastTimer;const dialog=$('#quizDialog'),info=$('#infoDialog');function notify(s){const t=$('#toast');t.textContent=s;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2100)}
 const levels = ['easy', 'medium', 'hard'];
 const selectedLectures = new Set();
 const topicFilter = $('#topicFilter');
 const lectureFilter = $('#lectureFilter');
-const shortTitles = {1: 'Introduction', 2: 'IaaS', 3: 'PaaS', 4: 'SaaS'};
+const shortTitles = {1: 'Introduction', 2: 'IaaS', 3: 'PaaS', 4: 'SaaS', 5: 'Cloud Native'};
 const chapterIds = [...new Set(qs.map(q => q.chapter))].sort((a, b) => a - b);
 
 function setPressed(button, pressed) {

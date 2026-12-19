@@ -2866,5 +2866,665 @@ window.QUESTIONS = [
     "sourceType": "bonus",
     "sourceUrl": "https://learn.microsoft.com/en-us/azure/architecture/patterns/deployment-stamp",
     "sourceLabel": "Microsoft Learn: Multitenant architecture"
+  },
+  {
+    "id": "c5-01",
+    "chapter": 5,
+    "topic": "Cloud-native architecture",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "Which design goals define the cloud-native approach in Chapter 5?",
+    "options": [
+      "Scalability, resilience, and flexibility",
+      "Fixed capacity, manual recovery, and local storage",
+      "One codebase, one server, and one release cycle",
+      "Dedicated hardware, fixed workloads, and manual setup"
+    ],
+    "answer": 0,
+    "why": "Cloud-native applications use cloud capabilities to adapt to demand, recover from failures, and support change.",
+    "page": 7,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-02",
+    "chapter": 5,
+    "topic": "Microservices",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What is the usual responsibility of one microservice?",
+    "options": [
+      "All operations that use the same programming language",
+      "Data storage for every business function",
+      "Every function deployed to the same server",
+      "One independently deployable business function"
+    ],
+    "answer": 3,
+    "why": "Each microservice has a focused business responsibility and can be developed, deployed, and scaled independently.",
+    "page": 25,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-03",
+    "chapter": 5,
+    "topic": "Serverless computing",
+    "difficulty": "easy",
+    "style": "scenario",
+    "prompt": "A team uploads a function that should run whenever a new file arrives in an S3 bucket. Which AWS service runs the function in the lecture example?",
+    "options": [
+      "Amazon API Gateway",
+      "Amazon S3",
+      "AWS Lambda",
+      "Amazon EC2"
+    ],
+    "answer": 2,
+    "why": "The S3 upload supplies the event. Lambda executes the function on demand.",
+    "page": 50,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-04",
+    "chapter": 5,
+    "topic": "Kubernetes",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "What is the smallest deployable unit in Kubernetes, capable of holding one or more containers?",
+    "options": [
+      "A node",
+      "A Pod",
+      "A service",
+      "A cluster"
+    ],
+    "answer": 1,
+    "why": "A Pod wraps one or more containers and represents a single application instance in the cluster.",
+    "page": 89,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-05",
+    "chapter": 5,
+    "topic": "DevOps",
+    "difficulty": "easy",
+    "style": "applied",
+    "prompt": "A team wants developers and operations staff to share responsibility for releases. Which practice supports this goal?",
+    "options": [
+      "Hand over production issues to operations without developer involvement",
+      "Stop collecting feedback once the release goes live",
+      "Monitor releases together and share feedback continuously",
+      "Keep the deployment process separate from development work"
+    ],
+    "answer": 2,
+    "why": "DevOps combines shared ownership with monitoring and feedback so both teams can improve releases.",
+    "page": 94,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-06",
+    "chapter": 5,
+    "topic": "Containers and orchestration",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A team has already packaged a service with Docker. Which component runs the containers on a node, and which manages deployment and scaling across nodes?",
+    "options": [
+      "The Dockerfile runs containers and the runtime schedules deployments.",
+      "The container runtime runs containers and Kubernetes orchestrates them.",
+      "Kubernetes runs containers directly and the image registry schedules them.",
+      "The API gateway runs containers and the service mesh deploys them."
+    ],
+    "answer": 1,
+    "why": "The runtime executes containers on each node. Kubernetes coordinates deployment, scaling, and recovery.",
+    "page": 21,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-07",
+    "chapter": 5,
+    "topic": "Microservices",
+    "difficulty": "medium",
+    "style": "scenario",
+    "prompt": "Payment traffic triples while profile traffic stays flat. Which action uses the scaling advantage of microservices most directly?",
+    "options": [
+      "Add instances of the payment service alone",
+      "Scale every component by the same factor",
+      "Combine the payment and profile services before scaling",
+      "Add instances of the profile service alone"
+    ],
+    "answer": 0,
+    "why": "Independent deployment lets capacity grow where demand increases without scaling unrelated services.",
+    "page": 38,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-08",
+    "chapter": 5,
+    "topic": "Serverless computing",
+    "difficulty": "medium",
+    "style": "fundamental",
+    "prompt": "What distinguishes Function as a Service (FaaS) from Backend as a Service (BaaS)?",
+    "options": [
+      "FaaS provides ready-made APIs while BaaS runs user functions.",
+      "FaaS handles storage while BaaS schedules container workloads.",
+      "FaaS and BaaS both require the user to manage a server.",
+      "FaaS runs triggered code while BaaS offers prebuilt backend APIs."
+    ],
+    "answer": 3,
+    "why": "FaaS executes a function you supply. BaaS provides capabilities such as authentication and storage.",
+    "page": 43,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-09",
+    "chapter": 5,
+    "topic": "Cloud-native databases",
+    "difficulty": "medium",
+    "style": "scenario",
+    "prompt": "The shipping team owns its own database. Under the database-per-service pattern, how should the orders service normally obtain shipping information?",
+    "options": [
+      "Read tables directly using the shipping database credentials",
+      "Move the shipping tables into a common database for all services",
+      "Request the information through the shipping service API",
+      "Have both services write directly to the same tables"
+    ],
+    "answer": 2,
+    "why": "The shipping service keeps ownership of its storage and exposes needed information through an API.",
+    "page": 71,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-10",
+    "chapter": 5,
+    "topic": "Infrastructure as Code",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "An engineer describes the network and servers a project needs. The provisioning tool chooses the steps to create them. Which approach is this?",
+    "options": [
+      "Imperative, because the tool executes steps",
+      "Imperative, because the configuration is stored in a file",
+      "Declarative, because the author lists every operation in sequence",
+      "Declarative, because the configuration specifies the final state"
+    ],
+    "answer": 3,
+    "why": "Declarative configuration describes the target state and leaves the procedure to the tool.",
+    "page": 98,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-11",
+    "chapter": 5,
+    "topic": "Cloud-native architecture",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "An app needs one entry point for clients and automatic retries with mutual TLS between internal services. How should the architecture divide these jobs?",
+    "options": [
+      "A service mesh handles client entry and a database handles internal retries.",
+      "An API gateway routes client requests and a service mesh handles internal communication.",
+      "An API gateway handles both jobs while the mesh manages database replicas.",
+      "A container runtime routes client requests and a gateway stores service data."
+    ],
+    "answer": 1,
+    "why": "The gateway is the client entry point. The mesh manages service-to-service traffic, including retries and mutual TLS.",
+    "page": 20,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-12",
+    "chapter": 5,
+    "topic": "Serverless computing",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "Two separate function invocations process the same checkout. The second needs the cart from the first. Which design fits stateless execution?",
+    "options": [
+      "Replace the HTTP trigger with a queue and keep the cart only in memory.",
+      "Keep the cart in a local variable and expect the next call to inherit it.",
+      "Use a scheduled trigger so both calls share process memory.",
+      "Persist the cart in a database and retrieve it on the next invocation."
+    ],
+    "answer": 3,
+    "why": "Function invocations cannot depend on retained session memory. External storage makes state available across calls.",
+    "page": 45,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-13",
+    "chapter": 5,
+    "topic": "API gateways",
+    "difficulty": "hard",
+    "style": "applied",
+    "prompt": "A mobile checkout needs a single response built from product, payment, and shipping data. The team also wants to move rate limiting out of each service. Which two gateway patterns fit, in order?",
+    "options": [
+      "Aggregation and offloading",
+      "Routing and aggregation",
+      "Offloading and routing",
+      "Routing and offloading"
+    ],
+    "answer": 0,
+    "why": "Aggregation combines several service responses. Offloading moves common work such as rate limiting to the gateway.",
+    "page": 63,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-14",
+    "chapter": 5,
+    "topic": "Kubernetes",
+    "difficulty": "hard",
+    "style": "applied",
+    "prompt": "A Pod needs more memory than node A has available. Nodes B and C satisfy all placement rules. How should the scheduler proceed?",
+    "options": [
+      "Score all three nodes and check memory only after binding.",
+      "Filter out A, score B and C, then bind the Pod to the selected node.",
+      "Bind the Pod to A and wait for the memory requirement to change.",
+      "Bind the Pod to B and C simultaneously and compare their scores afterward."
+    ],
+    "answer": 1,
+    "why": "The scheduler filters unsuitable nodes before scoring eligible ones and binding the Pod to one node.",
+    "page": 88,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-15",
+    "chapter": 5,
+    "topic": "CI/CD",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A build has passed its tests and security checks. Which sequence tests the packaged release in staging before promoting it to production?",
+    "options": [
+      "Promote to production, build the image, then test in staging",
+      "Build the image, promote to production, then push it to the registry",
+      "Build and publish the image, deploy it to staging, test it, then promote it",
+      "Test the old staging deployment, promote it, then build the new image"
+    ],
+    "answer": 2,
+    "why": "The pipeline publishes the image before deployment and tests the staged release before production promotion.",
+    "page": 108,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-16",
+    "chapter": 5,
+    "topic": "Containers and orchestration",
+    "difficulty": "easy",
+    "style": "scenario",
+    "prompt": "A program passes tests on a developer’s laptop but fails in production because a library version differs. Which change addresses that mismatch directly?",
+    "options": [
+      "Run the same container image with its packaged dependencies in both environments",
+      "Add production replicas that use the existing library",
+      "Route production traffic through a new API gateway",
+      "Give each environment a separate dependency installation script"
+    ],
+    "answer": 0,
+    "why": "Packaging the application and its libraries together reduces the differences between development, testing, and production.",
+    "page": 13,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-17",
+    "chapter": 5,
+    "topic": "Microservices",
+    "difficulty": "easy",
+    "style": "applied",
+    "prompt": "An order service publishes a notification and continues working while another service processes it later. Which mechanism fits this asynchronous exchange?",
+    "options": [
+      "A blocking API call",
+      "A shared process stack",
+      "A request that waits for an immediate reply",
+      "A message broker"
+    ],
+    "answer": 3,
+    "why": "The broker carries messages between services so the sender can continue before the receiver finishes.",
+    "page": 37,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-18",
+    "chapter": 5,
+    "topic": "Serverless computing",
+    "difficulty": "easy",
+    "style": "scenario",
+    "prompt": "After a function sits idle, its first request takes longer than the next few requests. What is this delay called?",
+    "options": [
+      "Vendor lock-in",
+      "A cold start",
+      "An execution timeout",
+      "Configuration drift"
+    ],
+    "answer": 1,
+    "why": "A cold start adds time to the first invocation while the execution environment starts up.",
+    "page": 46,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-19",
+    "chapter": 5,
+    "topic": "Kubernetes",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "Which Kubernetes component stores cluster state, including resource definitions and node information?",
+    "options": [
+      "etcd",
+      "The scheduler",
+      "The kubelet",
+      "kube-proxy"
+    ],
+    "answer": 0,
+    "why": "Kubernetes keeps cluster state in etcd, a distributed key-value store.",
+    "page": 84,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-20",
+    "chapter": 5,
+    "topic": "CI/CD",
+    "difficulty": "easy",
+    "style": "applied",
+    "prompt": "Developers frequently merge small changes into a shared repository. Automated tests run on each merge. Which practice does this illustrate?",
+    "options": [
+      "Continuous deployment",
+      "Infrastructure provisioning",
+      "Continuous integration",
+      "Production rollback"
+    ],
+    "answer": 2,
+    "why": "Continuous integration checks changes together in a shared codebase. Deploying a tested build is a later step.",
+    "page": 105,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-21",
+    "chapter": 5,
+    "topic": "Serverless computing",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "An Azure function runs when a file arrives and sends its result to another Azure service. What do the trigger and the optional binding do?",
+    "options": [
+      "The trigger stores the result and the binding starts the function.",
+      "The trigger starts the function and the binding connects it to the destination.",
+      "The trigger allocates a server and the binding sets the replica count.",
+      "The trigger sets the runtime language and the binding deploys the code."
+    ],
+    "answer": 1,
+    "why": "A trigger defines what starts execution. A binding can integrate the function with another Azure service.",
+    "page": 53,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-22",
+    "chapter": 5,
+    "topic": "Cloud-native databases",
+    "difficulty": "medium",
+    "style": "fundamental",
+    "prompt": "A team needs SQL queries and wants to scale horizontally as its data grows. Which pair belongs to the distributed SQL category in the lecture?",
+    "options": [
+      "DynamoDB and Bigtable",
+      "MongoDB Atlas and Cassandra",
+      "Cloud Spanner and CockroachDB",
+      "Bigtable and MongoDB Atlas"
+    ],
+    "answer": 2,
+    "why": "Cloud Spanner and CockroachDB support SQL while distributing work across multiple machines. The other pairs are NoSQL examples.",
+    "page": 73,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-23",
+    "chapter": 5,
+    "topic": "Kubernetes",
+    "difficulty": "medium",
+    "style": "scenario",
+    "prompt": "An application needs a display language and a private database password. How should the team supply these separately from the application code?",
+    "options": [
+      "Use a ConfigMap for the language and a Secret for the password.",
+      "Use a Secret for the language and a ConfigMap for the password.",
+      "Store both values in a ConfigMap mounted as a volume.",
+      "Bake the password into the image and put the language in a Secret."
+    ],
+    "answer": 0,
+    "why": "ConfigMaps hold ordinary settings. A Secret is the Kubernetes object intended for sensitive values such as passwords.",
+    "page": 82,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-24",
+    "chapter": 5,
+    "topic": "Microservices",
+    "difficulty": "medium",
+    "style": "scenario",
+    "prompt": "An order has been marked paid, but the reporting service still shows it as pending. The two services keep separate databases and agree after a short delay. Which concept explains this?",
+    "options": [
+      "Synchronous replication before each write completes",
+      "A single transaction across both databases",
+      "Automatic rollback of the payment",
+      "Eventual consistency between services"
+    ],
+    "answer": 3,
+    "why": "With separate databases, one service may receive an update later than another. Eventual consistency allows the records to converge after that delay.",
+    "page": 39,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-25",
+    "chapter": 5,
+    "topic": "Service mesh",
+    "difficulty": "medium",
+    "style": "fundamental",
+    "prompt": "How does a sidecar-based service mesh divide responsibilities between the proxies and the control plane?",
+    "options": [
+      "The control plane handles every request while sidecars store the routing policies.",
+      "Each proxy sets global policy and the control plane forwards application traffic.",
+      "Sidecars handle each service’s traffic and the control plane configures the proxies.",
+      "Sidecars schedule service replicas and the control plane builds their images."
+    ],
+    "answer": 2,
+    "why": "A proxy beside each instance handles incoming and outgoing traffic. The mesh control plane supplies the proxy configuration.",
+    "page": 68,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-26",
+    "chapter": 5,
+    "topic": "API gateways",
+    "difficulty": "hard",
+    "style": "applied",
+    "prompt": "A gateway must send requests to the catalog based on the URL, convert HTTP calls to gRPC, and rename a request header. Which functions match those requirements in order?",
+    "options": [
+      "Routing, protocol translation, request transformation",
+      "Load balancing, request transformation, aggregation",
+      "Routing, request transformation, protocol translation",
+      "Aggregation, protocol translation, load balancing"
+    ],
+    "answer": 0,
+    "why": "Routing selects the backend, protocol translation changes how it is called, and request transformation edits fields such as headers.",
+    "page": 60,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-27",
+    "chapter": 5,
+    "topic": "API gateways",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "All backend services are healthy, yet clients lose access whenever the only gateway instance restarts. Which change addresses the failure and helps detect it next time?",
+    "options": [
+      "Increase backend replicas and keep a single gateway with longer timeouts.",
+      "Run redundant gateway instances, distribute traffic, and monitor their health.",
+      "Add retries between internal services and monitor database reads.",
+      "Cache gateway routes on the same instance and increase its memory."
+    ],
+    "answer": 1,
+    "why": "One gateway instance can interrupt access to every service. Redundancy keeps another path available, and monitoring helps the team spot failures.",
+    "page": 65,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-28",
+    "chapter": 5,
+    "topic": "Kubernetes",
+    "difficulty": "hard",
+    "style": "fundamental",
+    "prompt": "In the Kubernetes control plane, which component checks whether a client may submit a resource and validates the request before the resource is stored?",
+    "options": [
+      "The scheduler, when it checks node capacity",
+      "The kubelet, when it reads the Pod specification",
+      "etcd, when it stores the resource definition",
+      "The API server, during authorization and validation"
+    ],
+    "answer": 3,
+    "why": "The API server checks permissions and validates incoming requests. It communicates with etcd to persist cluster resources.",
+    "page": 85,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-29",
+    "chapter": 5,
+    "topic": "Kubernetes",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A Pod has already been assigned to a healthy worker. Its runtime can start containers manually, but the node stops running probes and reporting Pod status. Which component should the operator check first?",
+    "options": [
+      "The kubelet on that worker",
+      "The scheduler in the control plane",
+      "The proxy that maintains Service network rules",
+      "The API gateway that receives client requests"
+    ],
+    "answer": 0,
+    "why": "The kubelet supervises assigned Pods on its node, runs probes, and reports status. Scheduling has already happened, and a working runtime alone cannot perform those duties.",
+    "page": 90,
+    "sourceType": "course"
+  },
+  {
+    "id": "c5-30",
+    "chapter": 5,
+    "topic": "Infrastructure as Code",
+    "difficulty": "hard",
+    "style": "applied",
+    "prompt": "After several manual changes, test and production behave differently. The team also needs to identify the last working setup and restore it. Which approach addresses both needs?",
+    "options": [
+      "Record resource metrics and add more capacity to the test environment.",
+      "Keep separate snapshots of the application logs after each deployment.",
+      "Use shared infrastructure definitions and keep their revision history in Git.",
+      "Increase deployment frequency and make each environment’s changes by hand."
+    ],
+    "answer": 2,
+    "why": "Applying common definitions reduces configuration drift. Git preserves earlier revisions so the team can inspect changes and restore an earlier configuration.",
+    "page": 102,
+    "sourceType": "course"
+  },
+  {
+    "id": "b5-1",
+    "chapter": 5,
+    "topic": "Containers and orchestration",
+    "difficulty": "easy",
+    "style": "fundamental",
+    "prompt": "Two standard Linux containers run on the same Linux host. Which resource do they share by design?",
+    "options": [
+      "A single writable application directory",
+      "The host’s operating system kernel",
+      "A single set of environment variables",
+      "A common writable root filesystem"
+    ],
+    "answer": 1,
+    "why": "The host kernel runs the isolated container processes. Each virtual machine, by comparison, boots its own kernel.",
+    "audience": "junior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://docs.docker.com/learn/content/what-is-a-container/",
+    "sourceLabel": "Docker Learn — Containers"
+  },
+  {
+    "id": "b5-2",
+    "chapter": 5,
+    "topic": "Kubernetes",
+    "difficulty": "easy",
+    "style": "applied",
+    "prompt": "A web app in a Pod listens on localhost port 8080. A helper container in the same Pod needs to call it. Which address can the helper use directly?",
+    "options": [
+      "The cluster API server on port 8080",
+      "The worker node’s public IP on port 8080",
+      "A new external load balancer on port 8080",
+      "localhost:8080"
+    ],
+    "answer": 3,
+    "why": "Containers in one Pod share a network namespace. The helper can reach the app on the same loopback address and port.",
+    "audience": "junior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://kubernetes.io/docs/concepts/workloads/pods/",
+    "sourceLabel": "Kubernetes — Pod networking"
+  },
+  {
+    "id": "b5-3",
+    "chapter": 5,
+    "topic": "Kubernetes",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "A service is healthy, but a required dependency occasionally goes offline. The team wants traffic to pause during the outage without restarting the application. Which probe design fits?",
+    "options": [
+      "Fail the liveness probe whenever the dependency is unreachable.",
+      "Check the dependency only in a startup probe.",
+      "Include the dependency in readiness and use liveness to check the application itself.",
+      "Fail both readiness and liveness as soon as the dependency goes offline."
+    ],
+    "answer": 2,
+    "why": "A failed readiness check takes the Pod out of normal Service traffic. A separate liveness check avoids restarting a healthy application during a dependency outage.",
+    "audience": "senior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+    "sourceLabel": "Kubernetes — Container probes"
+  },
+  {
+    "id": "b5-4",
+    "chapter": 5,
+    "topic": "Serverless computing",
+    "difficulty": "hard",
+    "style": "scenario",
+    "prompt": "An event can reach a Lambda function more than once. The function credits a customer account. Which design keeps a second delivery from crediting it again?",
+    "options": [
+      "Generate a new transaction identifier for each invocation.",
+      "Record the event ID and apply the credit in one atomic operation only if the ID is new.",
+      "Limit concurrency to one so duplicate events execute in sequence.",
+      "Increase the timeout so each invocation has longer to finish."
+    ],
+    "answer": 1,
+    "why": "Idempotent processing gives repeated deliveries the same effect as one. Using a stable event ID and recording it with the credit prevents duplicates even when invocations overlap.",
+    "audience": "senior",
+    "sourceType": "bonus",
+    "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html",
+    "sourceLabel": "AWS Lambda — Best practices"
+  },
+  {
+    "id": "b5-5",
+    "chapter": 5,
+    "topic": "Serverless computing",
+    "difficulty": "medium",
+    "style": "scenario",
+    "prompt": "An interviewer describes a Lambda function that creates thumbnails in the same S3 bucket that triggers it on every upload. How can the team keep one bucket and avoid a loop?",
+    "options": [
+      "Trigger only on the originals/ prefix and write thumbnails under resized/.",
+      "Change each thumbnail’s filename but keep triggering on every upload.",
+      "Limit the function to one concurrent invocation and keep the trigger unchanged.",
+      "Increase the function timeout before uploading each thumbnail."
+    ],
+    "answer": 0,
+    "why": "Filtering the trigger to the input prefix keeps output files from starting the function again. A new filename alone still produces an upload event.",
+    "audience": "interview",
+    "sourceType": "bonus",
+    "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html",
+    "sourceLabel": "AWS Lambda — S3 notifications"
+  },
+  {
+    "id": "b5-6",
+    "chapter": 5,
+    "topic": "Kubernetes",
+    "difficulty": "medium",
+    "style": "applied",
+    "prompt": "A Kubernetes Deployment runs image v1 with three replicas. The team changes the image to v2, scales to six replicas, then rolls back to the v1 revision. With no autoscaler, what is the desired state?",
+    "options": [
+      "Image v2 with three replicas",
+      "Image v2 with six replicas",
+      "Image v1 with three replicas",
+      "Image v1 with six replicas"
+    ],
+    "answer": 3,
+    "why": "Deployment rollback restores the earlier Pod template, including the image. Scaling changes the desired replica count separately, so it stays at six.",
+    "audience": "interview",
+    "sourceType": "bonus",
+    "sourceUrl": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+    "sourceLabel": "Kubernetes — Deployment revisions"
   }
 ];
